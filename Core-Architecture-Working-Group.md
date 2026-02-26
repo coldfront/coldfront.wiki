@@ -1,4 +1,3 @@
-# Core Architecture Working Group
 
 The Core Architecture Working Group is tasked with the following items.  
 * Identifying functionality that should be migrated out of the core and into plugins.

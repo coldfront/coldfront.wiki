@@ -30,3 +30,23 @@ The team discussed challenges with template management and integration in their 
 The team discussed the implementation of HTMX in Coldfront, with Andrew highlighting its potential for enhancing the UI through partial updates and its compatibility with Django. John LaGrone suggested a long-term goal of refactoring Django views to use APIs for substantive actions, which Cecilia supported, noting that some logic has already been moved from views to models. They agreed on a gradual approach to this refactoring, identifying low-hanging fruit and addressing it in pull requests as opportunities arise.
 #### Notification Center and Git Workflow
 The team discussed plans for a notification center and project archival functionality. Cecilia will work on implementing a project.archive function and initial steps for the notification center. Chris suggested exploring the relationship between the API and Django queue tasks, proposing a higher-level API that could be pulled into tasks as needed. John LaGrone shared his previous work on a notification center to consolidate notifications for users with multiple projects. The team agreed on a new Git workflow, with "main" as the stable version and "develop" for new features and architectural changes. Andrew mentioned starting preliminary work on the next version of Cold Front, focusing on a new Django app to restructure logic and improve modularity. The team discussed the importance of maintaining backward compatibility for 1.1.x releases while allowing for invasive changes in the 2.0 release.
+
+## 1/29/2026 Meeting Summary
+
+Group decided to start creating and sharing more detailed meeting summaries to document the discussion, and share with the broader community.
+
+## 1/15/2026 Meeting Summary
+
+## 12/18/2025 Meeting Summary
+
+## 12/4/2025 Meeting Summary
+
+## 11/20/2025 Meeting Summary
+
+## 11/06/2025 Meeting Summary
+
+## 10/23/2026 Meeting Summary
+
+## 10/09/2026 Meeting Summary
+
+First meeting of the working group

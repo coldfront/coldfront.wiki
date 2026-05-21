@@ -1,5 +1,18 @@
 The Core Architecture Working Group meets every other week on Thursday at 3PM Eastern time.
 
+## 5/21/2026 Meeting Summary
+
+
+### Resource Allocation System Demonstration
+Matthew demonstrated a new system for managing resource allocation forms in Coldfront at IU, which automatically generates forms based on available resources and handles different requirements for various services. The system uses two main plugins: a customizable forms plugin for basic forms and a Coldfront Custom Resources plugin for more complex setups, with additional functionality implemented through allocation attribute types and persistent functions. When asked about upgrade experiences, Matthew explained that while moving customizations to plugins has helped, upgrading Coldfront still requires significant effort due to existing core modifications and ongoing conflicts throughout the codebase.
+### Coldfront Upgrade Strategy Discussion
+Chris discussed challenges with upgrading Coldfront while maintaining customizations in a separate app, expressing uncertainty about whether to benefit from new releases while keeping his customizations isolated. Andrew suggested using subclassing instead of overriding core functionality, though acknowledged this approach has its limits. John proposed categorizing customizations as either cosmetic or logical changes to improve the upgrade process, while Matthew noted that formatting changes caused by Coldfront following PEP 8 standards led to numerous small conflicts during recent upgrades.
+### Coldfront Version 2.0 Design Goals
+The team discussed design goals for version 2.0, with John suggesting that all actions should send signals even if not immediately used, and Simon proposing to make subclassing a first-class citizen with better documentation. Andrew confirmed that subclassing and mixins are already part of the current direction for plugin development. Raminder suggested scheduling a discussion at work or in a community meeting to showcase progress and provide direction. Andrew raised a question about authentication approaches, specifically whether Coldfront should support local user management beyond just authentication integration, and Simon shared that his site initially planned to use Coldfront for local user management but had to abandon that approach due to Coldfront's current design.
+### Coldfront Version 2 Authentication
+The team discussed authentication features for Coldfront version 2, focusing on local logins versus integration with external systems. Andrew proposed implementing a lighter-weight authentication approach using Django SocialAuth rather than full user management functionality, which would support various authentication mechanisms without local password management. The group explored the idea of implementing an invite system that would allow project owners to add users through an email verification process, with users authenticating through their institution's systems. Several team members reported successful testing of version 2, with Robert's student successfully setting up the system and handling a large user database. The team also discussed plugin development resources and migration strategies from version 1 to version 2.
+
+
 ## 2/12/2026 Meeting Summary
 
 ### Quick recap
@@ -49,4 +62,4 @@ Group decided to start creating and sharing more detailed meeting summaries to d
 
 ## 10/09/2026 Meeting Summary
 
-First meeting of the working group
+* First meeting of the working group

@@ -24,6 +24,12 @@ The Core Architecture Working Group is tasked with the following items.
 	- Security and Accessibility - Standards, documentation, review
 	- Providing examples of a couple ways one might implement ColdFront for those new to HPC, or starting from scratch.  i.e. explain a couple of the common PI - Project -Allocation models currently in use. 
 
+# Overview of work to date
+
+The ColdFront Core Architecture Working Group has been meeting biweekly since late 2025, bringing together contributors and administrators from institutions across the HPC community to collaboratively shape the future of ColdFront. The group's primary focus has been the design and planning of ColdFront 2.0 — a complete rebuild of the resource allocation system intended to address long-standing extensibility challenges. Unlike previous versions, the new release will require data migration through export and import processes rather than standard Django migrations, and is being built around a well-defined plugin API that makes subclassing and customization first-class concerns. A recurring theme across meetings has been reducing the friction that institutions experience when maintaining local modifications while staying current with upstream releases.
+
+In addition to the overarching v2.0 design effort, the working group has worked through a range of concrete architectural and operational questions. These include how billing and reporting capabilities should be scoped (with agreement that full billing belongs as a community-supported plugin rather than in core), how the resource allocation data model should handle one-versus-many resource relationships, and how the user and permission system should be restructured for greater flexibility. The group has also addressed authentication strategy for v2, Slurm account synchronization challenges, and the importance of thorough documentation and community-contributed plugin examples. A beta demonstration at the PERC conference has served as a near-term milestone to drive progress toward a releasable version.
+
 # Cold Front Version 2 Draft Proposal
 
 This is a working list of the elements of a version 2.0 branch of cold front.
